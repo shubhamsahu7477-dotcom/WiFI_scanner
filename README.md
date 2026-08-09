@@ -21,6 +21,10 @@ A Python-based WiFi Network Scanner that discovers active devices on your local 
 - Python 3.8+
 - Windows / Linux / macOS
 
+## 👁️ preview 
+
+<img width="1079" height="860" alt="Image" src="https://github.com/user-attachments/assets/f0076582-1263-4e36-8448-8c8915c27566" />
+
 ## 🚀 Installation
 
 Clone the repository
